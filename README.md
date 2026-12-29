@@ -1,74 +1,98 @@
-# Software Engineer
+<div align="center">
 
-## About Me
-**Name:** K.N.M.Tharindu N.B Kosgahakumbura  
-**Location:** IdameGedara, Wellawela, Ettampitiya  
-**Email:** shankosgahakumbura@gmail.com  
-**Phone:** +94768443963  
+# Tharindu Kosgahakumbura
 
-I am a Data Engineer with over a year of experience in Data Engineering/Analysis. I am also a part-time Graphic Designer. I am currently pursuing a Bachelor of Software Engineering Honours at the Open University of Sri Lanka. I am passionate about gaining more experience in Software Development and learning from other experienced team members. I have a keen interest in researching recent technologies.
+**Software Engineer** · Full-Stack Web · Mobile · Data
 
-## Skills
-- **Python:** 40%
-- **Java:** 35%
-- **HTML/CSS/JavaScript:** 30%
-- **Adobe Photoshop:** 40%
-- **Illustrator:** 35%
+*Available for freelance work*
 
-## Languages
-- **Sinhala:** Fluent
-- **English:** Proficient
+[GitHub](https://github.com/shancds) · [LinkedIn](https://www.linkedin.com/in/tharindu-kosgahakumbura-3b7b77162) · [Email](mailto:tharindukosgahakumbura@gmail.com)
 
-## Work Experience
-### Data Engineer / CDS
-**Jan 2021 - Current**  
-Working at Cey Digital Solution as a Data Engineer.
-
-### Graphic Designer / Yapa Computers
-**Jun 2019 - Mar 2020**  
-Worked as a Graphic Designer. Resigned to pursue higher studies.
-
-## Education
-### Bachelor of Software Engineering Honours
-**Jan 2021 - Current**  
-Open University of Sri Lanka - 20/21 Batch
-
-### General Certificate of Education (Advanced Level)
-**2017**  
-Subjects:  
-- Science For Technology: C  
-- Information & Communication Technology: C  
-- Engineering Technology: S  
-Index Number: 7523173
-
-### General Certificate of Education (Ordinary Level)
-**2014**  
-Subjects:  
-- Buddhism: A  
-- Sinhala language & literature: A  
-- English: A  
-- Citizan Education: A  
-- History: B  
-- Design & Technology: B  
-- Mathematics: C  
-- Science: C  
-- Second language (Tamil): C  
-- Art: S  
-Index Number: 44289286/95404813
-
-## Extra-Curricular Activities
-- **Team Sports:** Under seventeen player of Welimada Central College volleyball team (2014-2017)
-- **Track & Field Sports:** Participated in 100m, 200m, Long jump at school level
-
-## Other Qualifications
-- **Certificate of Residential Leadership Development:** Member of Welimada Central College prefect (2015-2017)
-- **Certificate of Information Technology and English Diploma:** E-soft Bandarawela
-- **Certificate of Auto Electrical Technology (NVQ III):** Technical College Bandarawela
-
-## Contact
-Feel free to reach out to me via email at [shankosgahakumbura@gmail.com](mailto:shankosgahakumbura@gmail.com) or by phone at +94 76 844 39 63.
+</div>
 
 ---
 
-Thank you for visiting my portfolio!
+## About
 
+Software Engineer with over 3 years of combined experience in software development, data engineering and graphic design. I build full-stack web and mobile apps, automate workflows and learn new technologies quickly.
+
+## Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| **Frontend** | React, TypeScript |
+| **Backend** | Express.js, Laravel (PHP), Python |
+| **Mobile** | Flutter (Dart) |
+| **Database** | PostgreSQL, PL/pgSQL, MySQL |
+| **AI & Data** | Azure OpenAI, MCP, Selenium, PhantomBuster, KNIME, Gorse |
+| **Design** | Adobe Photoshop, Adobe Illustrator |
+
+## Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **Worklenz** | Project management and CRM platform. I develop features and improve performance, and added programmatic SEO, an AI smart chat and MCP integration. | React, TypeScript, Express.js, PostgreSQL, Azure OpenAI, MCP |
+| **TripSyncGo** | Travel management product. I developed the service-provider mobile app and web platform for drivers, guides and hotels. | Flutter, TypeScript, PostgreSQL |
+| **Paytech** | Payment integration project where I contributed to full-stack development. | React, Laravel, MySQL |
+| **Kokis** | Recommendation system for a news app, built on the Gorse recommendation engine. | Gorse, PostgreSQL |
+| **Brandlenz** | Automated data scraping pipelines that collect and prepare data. | Selenium, PhantomBuster, KNIME, MySQL |
+| **EchoTalk** | Contributed to a mobile app for people with hearing impairments, integrated with Telegram. | Mobile, Telegram |
+| **Telegram Bots** | Bots for group management with OpenAI powered features. | Python, OpenAI |
+
+## Experience
+
+| Period | Role | Company |
+| --- | --- | --- |
+| 2024 - Present | Associate Software Engineer | CDS (Pvt) Ltd, Bandarawela |
+| 2023 - 2024 | Junior Software Engineer | CDS (Pvt) Ltd, Bandarawela |
+| 2021 - 2022 | Data Analysis Intern / Trainee Data Analyst | CDS (Pvt) Ltd, Bandarawela |
+| 2018 - 2019 | Graphic Designer | Yapa Printers, Welimada |
+
+## Education
+
+| Period | Qualification | Institute |
+| --- | --- | --- |
+| 2025 - Present | Bachelor of Software Engineering (Honours) | Open University of Sri Lanka |
+| 2021 - 2025 | Higher Diploma in Software Engineering | Open University of Sri Lanka |
+| 2019 - 2020 | Diploma in Information and Communication / English | ESOFT Metro Campus |
+| 2015 - 2017 | GCE Advanced Level | Welimada Central College |
+| 2014 | GCE Ordinary Level | Welimada Central College |
+
+## Languages
+
+Sinhala · English
+
+## Contact
+
+- **Email:** [tharindukosgahakumbura@gmail.com](mailto:tharindukosgahakumbura@gmail.com)
+- **Phone:** +94 76 844 3963
+
+---
+
+## About this repository
+
+This is the source of my portfolio website, made with plain HTML, CSS and JavaScript.
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Portfolio page: all the text and projects |
+| `assets/css/style.css` | Design and theme colours |
+| `assets/js/main.js` | Menu, typing effect, animations and contact form |
+| `assets/img/` | Photo and favicon |
+| `assets/download/` | CV opened by the "Download CV" button |
+| `cv.html` | Older printable CV page, not linked from the site |
+| `_config.yml` | GitHub Pages settings |
+
+### Run locally
+
+No installation or build step is needed. Open `index.html` in a browser.
+
+No `.env` file or API keys are needed.
+
+### Common changes
+
+- **Job titles in the typing effect:** edit `data-roles` in `index.html`.
+- **Add a project:** copy one `<article>` block in the Projects section.
+- **Theme colours:** edit `--primary`, `--secondary` and `--gradient` in `style.css`.
+- **Replace the CV:** put the new PDF in `assets/download/` with the same filename.
+- **Contact form:** it opens the visitor's email app. To receive messages directly, add a form service URL (such as Formspree) to `data-endpoint` in `index.html`.

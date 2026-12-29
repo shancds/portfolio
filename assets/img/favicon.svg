@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.55" stop-color="#14062e"/>
+      <stop offset="1" stop-color="#0c1f5c"/>
+    </linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9d7bff"/>
+      <stop offset="1" stop-color="#4f9dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+
+  <!-- "TK." in Space Grotesk Bold, like the menu logo, saved as shapes -->
+  <path fill="#f3f4fb" d="M14.11 43.96L14.11 23.74L7 23.74L7 19.55L25.83 19.55L25.83 23.74L18.72 23.74L18.72 43.96ZM28.96 43.96L28.96 19.55L33.57 19.55L33.57 29.25L34.2 29.25L42.11 19.55L48 19.55L37.82 31.58L48.35 43.96L42.29 43.96L34.2 34.06L33.57 34.06L33.57 43.96Z"/>
+  <path fill="url(#dot)" d="M53.72 44.45C52.77 44.45 51.97 44.14 51.33 43.52C50.69 42.91 50.37 42.11 50.37 41.14C50.37 40.16 50.69 39.36 51.33 38.75C51.97 38.13 52.77 37.82 53.72 37.82C54.65 37.82 55.43 38.13 56.06 38.75C56.69 39.36 57 40.16 57 41.14C57 42.11 56.69 42.91 56.06 43.52C55.43 44.14 54.65 44.45 53.72 44.45Z"/>
+</svg>

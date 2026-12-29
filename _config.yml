@@ -3,3 +3,7 @@ logo: /assets/img/Tharindu_kosgahakumbura_2.png
 #description: Test below image
 show_download: true
 theme: jekyll-theme-minimal
+
+# Keep the README (private details) out of the published site
+exclude:
+  - README.md
