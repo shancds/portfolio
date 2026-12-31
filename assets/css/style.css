@@ -154,3 +154,49 @@ footer .socials { justify-content: center; margin-bottom: 16px; }
 
 /* Round the square photo */
 .photo img { display: block; border-radius: 50%; }
+
+/* ---- Mobile fixes ---- */
+/* Stop the background glow from making the page scroll sideways */
+.hero { overflow: hidden; overflow: clip; }
+/* Cards must never be wider than a small screen */
+.grid { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+
+@media (max-width: 760px) {
+  section { padding: 56px 0; }
+  .wrap { padding: 0 20px; }
+  h2 { margin-bottom: 24px; }
+  .menu-btn { width: 44px; height: 44px; margin-right: -10px; }
+  .links a:not(.btn) { align-self: stretch; text-align: center; padding: 4px 0; }
+  .links { align-items: center; max-height: calc(100vh - 64px); overflow-y: auto; }
+
+  /* Centre the top section under the photo */
+  .hero { padding: 96px 0 40px; min-height: auto; }
+  .hero-grid { gap: 32px; text-align: center; }
+  .hero .actions, .hero .socials { justify-content: center; }
+  .lead { margin: 0 auto; font-size: 1.02rem; }
+
+  .about-grid { gap: 24px; margin-bottom: 32px; }
+  .stats { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .stats .card { padding: 14px 8px; text-align: center; }
+  .stats strong { margin: 0 auto; font-size: 1.6rem; }
+  .stats span { display: block; font-size: .75rem; line-height: 1.4; }
+
+  .card { padding: 20px; }
+  /* 16px stops iPhones zooming in when a field is tapped */
+  .contact-form input, .contact-form textarea { font-size: 1rem; }
+}
+
+/* ---- Mobile side menu ---- */
+@media (max-width: 760px) {
+  .menu-btn { position: relative; z-index: 2; order: -1; margin: 0 0 0 -10px; }
+  .logo { margin-left: auto; }
+  .links { display: flex; position: absolute; top: 0; left: 0; right: auto; z-index: 1; width: min(280px, 80vw); height: 100vh; height: 100dvh; max-height: none; align-items: stretch; gap: 6px; padding: 80px 20px 24px; background: var(--card); border: 0; border-right: 1px solid var(--border); overflow-y: auto; translate: -100% 0; visibility: hidden; transition: translate .3s, visibility .3s; }
+  .nav.open .links { translate: 0 0; visibility: visible; box-shadow: 20px 0 40px rgba(0, 0, 0, .4); }
+  .links a:not(.btn) { text-align: left; padding: 12px 8px; font-size: 1rem; border-bottom: 1px solid var(--border); }
+  .links .btn { margin-top: 18px; padding: 12px 18px; text-align: center; }
+  /* dimmed area beside the menu: tap it to close */
+  .nav.open::before { content: ""; position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; height: 100dvh; background: rgba(0, 0, 0, .55); }
+  .nav.open .nav-inner { position: static; }
+  .nav.open .logo { position: relative; }
+  .menu-open, .menu-open body { overflow: hidden; }
+}

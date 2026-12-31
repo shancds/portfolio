@@ -3,10 +3,16 @@ const menuBtn = document.querySelector('.menu-btn');
 
 const setMenu = (open) => {
   nav.classList.toggle('open', open);
+  document.documentElement.classList.toggle('menu-open', open);
   menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.textContent = open ? '\u2715' : '\u2630';
 };
 menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
 document.querySelectorAll('.links a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+// Close on a tap outside the menu, the Escape key, or when the screen gets wide
+nav.addEventListener('click', (e) => { if (e.target === nav) setMenu(false); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+window.matchMedia('(min-width: 761px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
 
 const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
 window.addEventListener('scroll', onScroll, { passive: true });
